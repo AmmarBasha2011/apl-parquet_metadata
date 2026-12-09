@@ -1,20 +1,20 @@
 {
-  "name": "parquet_metadata",
-  "package": "parquet-metadata",
-  "version": "1.0.0",
-  "title": "مكتبة parquet_metadata — مكتبة parquet_metadata للغة APL للغة APL",
-  "description": "مكتبة parquet_metadata للغة APL. كلمات عربية للغة APL تلف حزمة parquet_metadata.",
-  "entry": "parquet_metadata_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "parquet-metadata"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "parquet_metadata"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-parquet_metadata"
+ "name": "parquet_metadata",
+ "package": "parquet-metadata",
+ "version": "1.0.0",
+ "title": "مكتبة parquet_metadata للغة APL",
+ "description": "مكتبة parquet_metadata للغة APL. كلمات عربية للغة APL تلف حزمة parquet_metadata.",
+ "entry": "parquet_metadata_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "parquet-metadata"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "parquet_metadata"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-parquet_metadata"
 }
