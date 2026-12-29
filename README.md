@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة parquet_metadata للغة APL
 
 مكتبة parquet_metadata للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `parquet_metadata`.
